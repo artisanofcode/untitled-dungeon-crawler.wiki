@@ -2,7 +2,7 @@
 
 A fantasy RPG dungeon crawler with randomized dungeons and unique classes.
 
-## 📝 Description
+## Description
 
 Enter a world forged by magic and shadow in Untitled Dungeon Crawler. Brave the depths
 of endless, shifting dungeons, where every step could lead to glory... or peril. Choose
@@ -15,7 +15,7 @@ time you descend. Are you ready to claim your destiny, or will the dungeon claim
 
 Brave the endless dungeons and forge your legend.
 
-## 🎥 Open Development
+## Open Development
 
 This game is being built in the open via a series of live coding streams. Join us to
 watch the development process, ask questions, and help shape the future vision. Follow
