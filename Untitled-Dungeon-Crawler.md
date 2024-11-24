@@ -1,5 +1,3 @@
-# Untitled Dungeon Crawler
-
 A fantasy RPG dungeon crawler with randomized dungeons and unique classes.
 
 ## Description
